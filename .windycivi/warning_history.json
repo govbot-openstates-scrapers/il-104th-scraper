@@ -10,5 +10,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2027-01-01": {
+    "warning_count": 44073,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "13:35:26 WARNING openstates: Duplicate entry in 'versions' - URL: https://ilga.gov/documents/legislation/104/HB/PDF/10400HB0001.pdf",
+      "13:35:26 WARNING openstates: Duplicate entry in 'versions' - URL: https://ilga.gov/Legislation/BillStatus/FullText?LegDocId=196719&DocName=10400HB0001&DocNum=1&DocTypeID=HB&LegID=156928&GAID=18&SessionID=114&SpecSess=&Session=&Print=1",
+      "13:35:26 WARNING openstates: Duplicate entry in 'versions' - URL: https://ilga.gov/documents/legislation/104/HB/PDF/10400HB0002.pdf"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
